@@ -4,7 +4,8 @@ Download the VM image here: https://www.dropbox.com/sh/lwe47njhcwy5f5w/AAA0ZrQvB
 
 ## The Paper
 
-You can find the (conditionally) accepted version of the paper here: https://www.dropbox.com/s/u83ciu6p53gcbia/main.pdf?dl=0
+You can find the (conditionally) accepted version of the paper here: 
+http://goto.ucsd.edu/~pvekris/docs/pldi16.pdf
 
 ## Instructions
 
