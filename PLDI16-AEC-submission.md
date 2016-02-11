@@ -8,7 +8,7 @@ You can find the (conditionally) accepted version of the paper here: https://www
 
 ## Instructions
 
-Open a terminal and go to `~/refscript`.
+First, open a terminal and `cd ~/refscript`.
 
 ### Basic Usage
 
