@@ -20,7 +20,7 @@ This will run our tool on the given TypeScript file; for well-formed inputs the 
 
     stack test refscript
 
-For each of the 571 regression tests, this should output a line looking like 'obj-07.ts: OK (0.65s)'. It should take ~8 minutes.
+For each of the 571 regression tests, this should output a line looking like `obj-07.ts: OK (0.65s)`. It should take ~8 minutes.
 
 ### PLDI16 Benchmarks
 
@@ -29,4 +29,4 @@ In section 5 of the paper we report the running times of our benchmark suite. Yo
     cd tests/pos/pldi16
     python regrtest.py
 
-For each of the 26 files in the benchmark suite, this should output a line looking like 'SUCCESS! d3/entries.ts 1.608330 seconds'. It should take ~10-15 minutes; the vast majority of that time it will appear to be doing nothing as it handles our most time-consuming test, 'navier-stokes-typed-octane.ts'.
+For each of the 26 files in the benchmark suite, this should output a line looking like `SUCCESS! d3/entries.ts 1.608330 seconds`. It should take ~10-15 minutes; the vast majority of that time it will appear to be doing nothing as it handles our most time-consuming test, `navier-stokes-typed-octane.ts`.
