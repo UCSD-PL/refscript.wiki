@@ -14,7 +14,7 @@ Open a terminal and go to `~/refscript`.
 
     stack exec -- rsc /path/to/file.ts
 
-This will run our tool on the given TypeScript file; for well-formed inputs the output should end in either `*** SAFE ***` or *** UNSAFE ***`.
+This will run our tool on the given TypeScript file; for well-formed inputs the output should end in either `*** SAFE ***` or `*** UNSAFE ***`.
 
 ### Regression testing
 
