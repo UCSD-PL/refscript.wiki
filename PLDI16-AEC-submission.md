@@ -27,7 +27,30 @@ For each of the 571 regression tests, this should output a line looking like `ob
 
 In section 5 of the paper we report the running times of our benchmark suite. You can run those tests as follows:
 
-    cd tests/pos/pldi16
-    python regrtest.py
+    stack test refscript:pldi16
 
-For each of the 26 files in the benchmark suite, this should output a line looking like `SUCCESS! d3/entries.ts 1.608330 seconds`. It should take ~10-15 minutes; the vast majority of that time it will appear to be doing nothing as it handles our most time-consuming test, `navier-stokes-typed-octane.ts`.
+It should take ~10-15 minutes; the vast majority of that time it will appear to be doing nothing as it handles our most time-consuming test, `navier-stokes-typed-octane.ts`.
+
+### Demonstrative examples
+
+`tests/demo` contains tests that demonstrate various features of `rsc`. They are listed below along with keywords representing features they exhibit. 
+
+    cast.ts (casting)
+    createElt.ts (casting, instanceof test)
+    ctor.ts (constructors, mutability of fields)
+    d3-sum.ts (inferring loop invariants, optional arguments, higher-order function)
+    infer.ts (inference, object literals, safety of array accesses)
+    lor.ts (type unions)
+    minindex-classic.ts (safety of array accesses)
+    minindex-modern-lib.ts
+    minindex-modern.ts (higher-order function)
+    negate.ts (typeof test)
+    opt-args.ts (optional arguments)
+    poly.ts (polymorphism)
+    reals.ts (real-valued non-linear arithmetic - note that you need to run this with the --real flag)
+    string-coercion.ts (typeof test)
+    variadic.ts (anonymous function, invoking a variadic function)
+    while-rec.ts
+
+All return `SAFE` in their current form, but we encourage you to change them to see that `rsc` does successfully reject unsafe programs - in some of the tests we've suggested example changes in comments saying `// Try [some change]`
+
