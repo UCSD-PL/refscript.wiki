@@ -33,7 +33,7 @@ It should take ~10-15 minutes; the vast majority of that time it will appear to 
 
 ### Demonstrative examples
 
-`tests/demo` contains tests that demonstrate various features of `rsc`. They are listed below along with keywords representing features they exhibit. 
+`tests/demo` contains tests that demonstrate various features of `rsc`. They are listed below along with some featuers they exhibit. 
 
     cast.ts (casting)
     createElt.ts (casting, instanceof test)
