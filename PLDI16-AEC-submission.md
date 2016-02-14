@@ -2,6 +2,8 @@
 
 Download the VM image here: https://www.dropbox.com/sh/lwe47njhcwy5f5w/AAA0ZrQvBbz5yTb_UR-19qBwa?dl=0
 
+The username and password are pldi16-aec
+
 ## The Paper
 
 You can find the (conditionally) accepted version of the paper here: 
