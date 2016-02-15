@@ -21,7 +21,7 @@ This will run our tool on the given TypeScript file; for well-formed inputs the 
 
 ### Regression testing
 
-    stack test refscript
+    stack test refscript:regression
 
 For each of the 571 regression tests, this should output a line looking like `obj-07.ts: OK (0.65s)`. It should take ~8 minutes.
 
