@@ -7,7 +7,7 @@ The username and password are "pldi16-aec".
 ## The Paper
 
 You can find the (conditionally) accepted version of the paper here: 
-http://goto.ucsd.edu/~pvekris/docs/pldi16.pdf
+http://goto.ucsd.edu/~pvekris/docs/pldi16-paper161.pdf
 
 ## Instructions
 
