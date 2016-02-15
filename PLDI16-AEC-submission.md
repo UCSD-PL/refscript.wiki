@@ -1,8 +1,10 @@
 ## The Artifact
 
-Download the VM image here: https://www.dropbox.com/sh/lwe47njhcwy5f5w/AAA0ZrQvBbz5yTb_UR-19qBwa?dl=0
+Download the VM image here: 
+http://goto.ucsd.edu/~pvekris/VMs/PLDI16-AEC/
 
-The username and password are "pldi16-aec".
+Load the image on VirtualBox. 
+If needed, the username and password are both `pldi16-aec`.
 
 ## The Paper
 
@@ -18,6 +20,8 @@ First, open a terminal and `cd ~/refscript`.
     stack exec -- rsc /path/to/file.ts
 
 This will run our tool on the given TypeScript file; for well-formed inputs the output should end in either `*** SAFE ***` or `*** UNSAFE ***`.
+
+See below for demonstrative examples.
 
 ### Regression testing
 
@@ -35,7 +39,7 @@ It should take ~10-15 minutes; the vast majority of that time it will appear to 
 
 ### Demonstrative examples
 
-`tests/demo` contains tests that demonstrate various features of `rsc`. They are listed below along with some featuers they exhibit. 
+`tests/demo` contains tests that demonstrate various features of `rsc`. They are listed below along with some features they exhibit. 
 
 * `cast.ts` (casting)
 * `createElt.ts` (casting, instanceof test)
