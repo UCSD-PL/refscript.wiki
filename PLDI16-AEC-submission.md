@@ -37,22 +37,22 @@ It should take ~10-15 minutes; the vast majority of that time it will appear to 
 
 `tests/demo` contains tests that demonstrate various features of `rsc`. They are listed below along with some featuers they exhibit. 
 
-    cast.ts (casting)
-    createElt.ts (casting, instanceof test)
-    ctor.ts (constructors, mutability of fields)
-    d3-sum.ts (inferring loop invariants, optional arguments, higher-order function)
-    infer.ts (inference, object literals, safety of array accesses)
-    lor.ts (type unions)
-    minindex-classic.ts (safety of array accesses)
-    minindex-modern-lib.ts
-    minindex-modern.ts (higher-order function)
-    negate.ts (typeof test)
-    opt-args.ts (optional arguments)
-    poly.ts (polymorphism)
-    reals.ts (real-valued non-linear arithmetic - note that you need to run this with the --real flag)
-    string-coercion.ts (typeof test)
-    variadic.ts (anonymous function, invoking a variadic function)
-    while-rec.ts
+* `cast.ts` (casting)
+* `createElt.ts` (casting, instanceof test)
+* `ctor.ts` (constructors, mutability of fields)
+* `d3-sum.ts` (inferring loop invariants, optional arguments, higher-order function)
+* `infer.ts` (inference, object literals, safety of array accesses)
+* `lor.ts` (type unions)
+* `minindex-classic.ts` (safety of array accesses)
+* `minindex-modern-lib.ts`
+* `minindex-modern.ts` (higher-order function)
+* `negate.ts` (typeof test)
+* `opt-args.ts` (optional arguments)
+* `poly.ts` (polymorphism)
+* `reals.ts` (real-valued non-linear arithmetic - note that you need to run this with the --real flag)
+* `string-coercion.ts` (typeof test)
+* `variadic.ts` (anonymous function, invoking a variadic function)
+* `while-rec.ts`
 
 All return `SAFE` in their current form, but we encourage you to change them to see that `rsc` does successfully reject unsafe programs - in some of the tests we've suggested example changes in comments saying `// Try [some change]`
 
