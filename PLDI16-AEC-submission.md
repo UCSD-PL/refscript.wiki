@@ -60,3 +60,21 @@ It should take ~10-15 minutes; the vast majority of that time it will appear to 
 
 All return `SAFE` in their current form, but we encourage you to change them to see that `rsc` does successfully reject unsafe programs - in some of the tests we've suggested example changes in comments saying `// Try [some change]`
 
+## Install
+
+If you want to build from source:
+
+### Dependencies
+
+* [stack](https://github.com/commercialhaskell/stack) The Haskell Tool Stack
+* [Node.js](http://nodejs.org/) (tested version v4.2.1) (You must get an executable called 'node' on your PATH - some versions may only create a 'nodejs' in which case you can rename/symlink)
+* [Z3 Binary](https://github.com/Z3Prover/z3/releases) version >= 4.3.2
+
+### Download and Build
+
+    git clone --recursive https://github.com/UCSD-PL/refscript
+    cd refscript
+    git checkout pldi16
+    git submodule update
+    stack setup
+    stack build
